@@ -1,8 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "ddjY0TFStxY=",
+  "dgSpecHash": "o0ummJGH5Ho=",
   "success": true,
   "projectFilePath": "C:\\Users\\Auslander\\Desktop\\Fundament_algoritmizations_Gluhov-Maxim\\materials\\zanyatie-07-massiv\\lesson_07_cs\\Lesson07.csproj",
-  "expectedPackageFiles": [],
+  "expectedPackageFiles": [
+    "C:\\Users\\Auslander\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.32\\microsoft.netcore.app.ref.8.0.32.nupkg.sha512",
+    "C:\\Users\\Auslander\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.32\\microsoft.windowsdesktop.app.ref.8.0.32.nupkg.sha512",
+    "C:\\Users\\Auslander\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.32\\microsoft.aspnetcore.app.ref.8.0.32.nupkg.sha512",
+    "C:\\Users\\Auslander\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.32\\microsoft.netcore.app.host.win-x64.8.0.32.nupkg.sha512"
+  ],
   "logs": []
 }
